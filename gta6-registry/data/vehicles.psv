@@ -1,0 +1,317 @@
+# GTA VI vehicle registry source data. One vehicle per line, pipe-separated.
+# group|class|year|brand|model|new_in_vi|sightings|status|real_world_inspiration|confidence
+# new_in_vi: Y = first appearance in the series, N = returning nameplate
+# sightings: T1 = Trailer 1 (Dec 2023), T2 = Trailer 2 (May 2025), SS = official screenshots/site,
+#            PO = pre-order bonus, UE = Ultimate Edition, WCC = West Coast Customs real build (Nov 2026), LK = Sept 2022 leak
+# status: confirmed-promo (shown in Rockstar material), confirmed-game (in the launch vehicle database only),
+#         speculative (leak only, absent from the launch database)
+# confidence: strong = close community match, likely = partial match or nameplate lineage, unidentified = no agreed match
+Cars|Coupes||Obey|8F Drafter|N|SS|confirmed-promo|2018 Audi RS5 Coupe|strong
+Cars|Coupes||Declasse|Akane|Y|T1,SS,LK|confirmed-promo|2nd-gen Chevrolet Aveo/Sonic hatchback (VW Golf Mk7 and Corolla E210 front cues)|strong
+Cars|Coupes||Übermacht|APOC|Y||confirmed-game||unidentified
+Cars|Coupes|1993|Dundreary|Arcturus|Y|LK|confirmed-game||unidentified
+Cars|Coupes|1985|Dinka|Blista|N||confirmed-game|Honda CR-X (Blista Compact lineage)|likely
+Cars|Coupes||Übermacht|Cypher|N|T1,SS|confirmed-promo|BMW M2 (F87), with BMW 8 Series headlights|strong
+Cars|Coupes|1990|Annis|Elegy|N|T1,SS|confirmed-promo|Nissan Skyline GT-R (R32/R33 blend)|strong
+Cars|Coupes||Fathom|FR36|N||confirmed-game|Infiniti G35 coupe (V35)|strong
+Cars|Coupes|1985|Karin|Futo|N|T1,LK|confirmed-promo|Toyota Corolla Levin AE86|strong
+Cars|Coupes|1932|Vapid|Hustler|N|SS|confirmed-promo|1932-34 Ford coupe hot rod|strong
+Cars|Coupes|1990|Willard|Lasso|Y||confirmed-game|Buick Reatta convertible (per GTA Wiki trailer ID)|likely
+Cars|Coupes||Ascot|Paragon|Y||confirmed-game||unidentified
+Cars|Coupes||Maibatsu|Penumbra|N|T1,T2,SS,LK|confirmed-promo|4th-gen Mitsubishi Eclipse|strong
+Cars|Coupes|1997|Maibatsu|Penumbra FF|N|SS|confirmed-promo|2nd-gen Mitsubishi Eclipse|strong
+Cars|Coupes|1982|Imponte|Ruiner|N|T1,SS|confirmed-promo|3rd-gen Pontiac Firebird / Chevrolet Camaro mix|strong
+Cars|Coupes||Benefactor|Schutzen|Y||confirmed-game||unidentified
+Cars|Coupes||Emperor|Vectre|N|T2,SS|confirmed-promo|Lexus RC F|strong
+Cars|Coupes||Buckingham|Windsor Drop|N||confirmed-game|Rolls-Royce Dawn|strong
+Cars|Muscle|1955|Declasse|Bobcat 500|Y||confirmed-game|1955 Chevrolet Bel Air / 150 (nameplate and year)|likely
+Cars|Muscle|1965|Albany|Buccaneer|N|SS,WCC|confirmed-promo|1963-65 Buick Riviera|strong
+Cars|Muscle|1965|Dundreary|Chino|N|T1,SS,LK|confirmed-promo|1962-66 Lincoln Continental|strong
+Cars|Muscle|1964|Invetero|Coquette|N|SS|confirmed-promo|Chevrolet Corvette C2 Sting Ray|strong
+Cars|Muscle|1959|Albany|Devanity|Y||confirmed-game|1959 Cadillac (Eldorado / Series 62)|likely
+Cars|Muscle|1972||Deviant|N||confirmed-game|AMC Javelin (GTA Online Schyster Deviant lineage)|likely
+Cars|Muscle||Vapid|Dominator|N|T1,SS|confirmed-promo|Ford Mustang (modern generation)|likely
+Cars|Muscle|1965|Vapid|Dominator|Y||confirmed-game|1965 Ford Mustang|likely
+Cars|Muscle||Vapid|Dominator ASP|N|T1,SS|confirmed-promo|2000 Ford Mustang SVT Cobra R|strong
+Cars|Muscle||Vapid|Dominator GT|N|SS|confirmed-promo|2018-23 Ford Mustang (S550) convertible|strong
+Cars|Muscle|1970|Vapid|Ganado|Y|SS,UE|confirmed-promo|1970s Ford Ranchero-style low-riding pickup (Jason's car; Ultimate Edition Retro Build kit)|likely
+Cars|Muscle|1969|Bravado|Gauntlet Custom|N|T1,SS,LK|confirmed-promo|1969 Dodge Charger Daytona / 1970 Plymouth Superbird|strong
+Cars|Muscle||Bravado|Gauntlet Hellfire|N|T1,T2,SS|confirmed-promo|2018 Dodge Challenger SRT Demon|strong
+Cars|Muscle|1950|Albany|Hermes|N|SS|confirmed-promo|1949-51 Mercury Eight lead sled|strong
+Cars|Muscle|1977|Albany|Manana|N|WCC|confirmed-promo|1970s Cadillac Eldorado / Lincoln Continental Mark convertible|likely
+Cars|Muscle|1977|Imponte|Phoenix|N||confirmed-game|1977 Pontiac Firebird Trans Am|strong
+Cars|Muscle|1972|Declasse|Picador|N|SS|confirmed-promo|1971-72 Chevrolet El Camino|strong
+Cars|Muscle|1956|Vapid|Slamvan|N||confirmed-game|1956 Ford F-100|likely
+Cars|Muscle|1968|Classique|Stallion|N||confirmed-game|Late-1960s Buick Skylark / GM A-body convertible|likely
+Cars|Muscle|1955|Vapid|Stanier|Y|PO,SS|confirmed-promo|1955 Ford Fairlane / Crown Victoria|likely
+Cars|Muscle|1967||Transgressor|Y|LK|confirmed-game||unidentified
+Cars|Muscle|1972|Declasse|Tulip|N|T1,T2,SS|confirmed-promo|1972 Chevrolet Chevelle Malibu|strong
+Cars|Muscle|1978|Declasse|Tulip M-100|N|T1,SS|confirmed-promo|1978-81 Chevrolet Malibu coupe|strong
+Cars|Muscle|1974|Declasse|Vamos|N||confirmed-game|Chevrolet Nova (mix of generations)|strong
+Cars|Muscle||Declasse|Vigero ZX Convertible|N|T1,SS|confirmed-promo|2016-18 Chevrolet Camaro SS Convertible|strong
+Cars|Muscle|1967|Declasse|Yosemite|N||confirmed-game|1967-72 Chevrolet C10|likely
+Cars|Off-Road|1977|BF|Bandito|N||confirmed-game|Volkswagen Baja Bug / dune buggy|likely
+Cars|Off-Road||Mer-Can|Blast|Y||confirmed-game||unidentified
+Cars|Off-Road|1967|Vapid|Dominator Buggy|Y|UE|confirmed-promo|1967 Ford Mustang converted to a mud-bogging buggy|likely
+Cars|Off-Road|1973|BF|Injection|N||confirmed-game|Meyers Manx dune buggy|strong
+Cars|Off-Road||Vapid|Marshall|N|SS|confirmed-promo|Chevrolet El Camino on a monster-truck chassis|strong
+Cars|Off-Road||Mer-Can|Outlaw|N|T1,SS|confirmed-promo|Polaris RZR-style side-by-side|likely
+Cars|Off-Road||Bravado|Swamp Blaster|Y||confirmed-game|Swamp buggy|likely
+Cars|Off-Road||HVY|Wastelander|N||confirmed-game|Custom off-road hauler (no single production basis)|unidentified
+Cars|Pickups||Bravado|Bison|N|T1,T2,SS|confirmed-promo|4th-gen Dodge Ram / 3rd-gen GMC Sierra|strong
+Cars|Pickups|1995|Bravado|Bison 900|Y|T1,T2,SS|confirmed-promo|2nd-gen Dodge Ram|strong
+Cars|Pickups||Bravado|Bison 1800|Y|T2,SS|confirmed-promo|5th-gen Ram 1500|strong
+Cars|Pickups||Bravado|Bison 3800|Y|T1,T2,SS|confirmed-promo|5th-gen Ram Heavy Duty|strong
+Cars|Pickups|1984|Vapid|Bobcat XL|N|T1,T2,SS,LK|confirmed-promo|3rd-gen Chevrolet C/K extended cab|strong
+Cars|Pickups||Vapid|Caracara 4x4|N|T1,T2,SS|confirmed-promo|Ford F-150 Raptor (P552)|strong
+Cars|Pickups||Karin|Contender|N|SS|confirmed-promo|Toyota Tundra (badge moved to Karin in VI)|likely
+Cars|Pickups|||Montagne Pickup|Y||confirmed-game||unidentified
+Cars|Pickups|1986||Rancher|N||confirmed-game|Chevrolet K5 Blazer / Ford Bronco|likely
+Cars|Pickups|1984|Karin|Rebel|N|SS,LK|confirmed-promo|4th-gen Toyota Hilux Xtracab|strong
+Cars|Pickups|||Reclaimer|Y||confirmed-game||unidentified
+Cars|Pickups|1970||Reclaimer|Y||confirmed-game||unidentified
+Cars|Pickups||Vapid|Riata|N||confirmed-game|Ford Bronco (6th-gen pickup concept render)|strong
+Cars|Pickups||Vapid|Sandking XL|N|T1,SS|confirmed-promo|Ford F-350 Super Duty crew cab|likely
+Cars|Pickups||Vapid|Sandking XT|N||confirmed-game|2020-22 Ford F-450 Super Duty|strong
+Cars|Pickups|1981||Walton|N||confirmed-game|1955 Chevrolet Task Force pickup|strong
+Cars|Pickups||Declasse|Yosemite 1500|N|SS|confirmed-promo|1999-2002 Chevrolet Silverado 1500 (GMT800)|strong
+Cars|Sedans||Obey|Animus|Y|T1,T2,SS|confirmed-promo|2nd-gen Audi S7|strong
+Cars|Sedans||Karin|Asterope GZ|N|SS|confirmed-promo|5th-gen Toyota Camry (XV30)|strong
+Cars|Sedans||Schyster|Bogan|Y|SS,LK|confirmed-promo|2nd-gen Chrysler Sebring|strong
+Cars|Sedans|2007|Bravado|Buffalo|N||confirmed-game|2006-10 Dodge Charger (LX)|likely
+Cars|Sedans|2019|Bravado|Buffalo|N|T1,SS,LK|confirmed-promo|2015-23 Dodge Charger (LD)|strong
+Cars|Sedans||Dinka|Chavos XS|Y|LK|confirmed-game|10th-gen Honda Accord|strong
+Cars|Sedans|1985|Albany|Emperor|N||confirmed-game|Mid-1980s Buick Electra / Park Avenue|likely
+Cars|Sedans|1998||Feroci|N|LK|confirmed-game|1st-gen Lexus GS / Toyota Aristo|strong
+Cars|Sedans|||Greta|Y||confirmed-game||unidentified
+Cars|Sedans|1992||Grouse|Y||confirmed-game||unidentified
+Cars|Sedans|2020|Declasse|Impaler|Y||confirmed-game|10th-gen Chevrolet Impala|likely
+Cars|Sedans|1980|Declasse|Impaler|Y||confirmed-game|1977-85 Chevrolet Impala (also seen as a donk)|likely
+Cars|Sedans|1995|Declasse|Impaler SZ|N|SS|confirmed-promo|1994-96 Chevrolet Impala SS|strong
+Cars|Sedans|||Intruder|N||confirmed-game||unidentified
+Cars|Sedans|||Jugular|N||confirmed-game|Audi RS7 (GTA Online Ocelot Jugular lineage)|likely
+Cars|Sedans||Vapid|Lowline|Y||confirmed-game|Facelifted 6th-gen Ford Taurus|strong
+Cars|Sedans|1971||Parkland|Y||confirmed-game||unidentified
+Cars|Sedans||Schyster|PMP 700|Y|T1,SS|confirmed-promo|2015-23 Chrysler 300|strong
+Cars|Sedans|||Primo|N||confirmed-game||unidentified
+Cars|Sedans||Coil|Raiden|N||confirmed-game|Tesla Model S|likely
+Cars|Sedans||Benefactor|Schafter S|Y||confirmed-game|Mercedes-Benz E-Class (W211) (per GTA Wiki leak ID)|likely
+Cars|Sedans|1998|Vapid|Stanier|N|T1,LK|confirmed-promo|1st-gen Ford Crown Victoria / Mercury Grand Marquis|strong
+Cars|Sedans|||Stanier G2|Y||confirmed-game|2nd-gen Ford Crown Victoria (nameplate lineage)|likely
+Cars|Sedans||Dinka|Sugoi|N|SS|confirmed-promo|Honda Civic Type R (FK8) / Subaru WRX|strong
+Cars|Sedans|1961||Sungrazer|Y||confirmed-game||unidentified
+Cars|Sedans||Obey|Tailgater S|N|SS|confirmed-promo|Audi RS3 Sedan (8V)|strong
+Cars|Sedans||Albany|V-STR|N|SS|confirmed-promo|2016-19 Cadillac CTS-V|strong
+Cars|Sedans|1985||Woodland|Y||confirmed-game|1980s wood-panel wagon (Chrysler LeBaron Town & Country suspected)|likely
+Cars|Sedans|||Transient|Y||confirmed-game||unidentified
+Cars|Sports||Bravado|Banshee|N||confirmed-game|Dodge Viper|strong
+Cars|Sports||Grotti|Carbonizzare|N|T1,SS|confirmed-promo|Aston Martin V12 Zagato / Ferrari California|strong
+Cars|Sports|1988|Pfister|Comet|N|T1|confirmed-promo|Porsche 911 (964)|strong
+Cars|Sports||Pfister|Comet S2|N|T1,SS|confirmed-promo|Porsche 911 Cabriolet (992)|strong
+Cars|Sports||Invetero|Coquette|N|T2,WCC|confirmed-promo|Chevrolet Corvette (generation unclear in VI)|likely
+Cars|Sports||Invetero|Coquette D10|N|T1,T2,SS,LK|confirmed-promo|Chevrolet Corvette C8|strong
+Cars|Sports||Pfister|Growler|N|T1,T2|confirmed-promo|Porsche 718 Cayman (992 GT3 front cues in VI)|strong
+Cars|Sports|||Kit Car|Y||confirmed-game||unidentified
+Cars|Sports|1964|Declasse|Mamba GT|Y|LK|confirmed-game|1960s Shelby Cobra Daytona-style coupe|likely
+Cars|Sports||Pfister|Neon|N|SS|confirmed-promo|Porsche Mission E / Taycan|strong
+Cars|Sports||Benefactor|Schafter V12|N|T1,T2|confirmed-promo|Mercedes-Benz S-Class / E-Class AMG sedan|likely
+Cars|Sports|1985|Übermacht|Sentinel|N||confirmed-game|BMW 3 Series (E30) convertible|strong
+Cars|Sports||Emperor|Sultan|N||confirmed-game|Subaru Impreza / Mitsubishi Lancer (badge moved to Emperor in VI)|likely
+Cars|Supercars|1995|Grotti|Cheetah|N|T1,SS,UE,WCC|confirmed-promo|Ferrari Testarossa (Ferrari 328 front)|strong
+Cars|Supercars||Progen|Emerus|N|SS,WCC|confirmed-promo|McLaren Senna|strong
+Cars|Supercars||Piccia|Furia|N|T1,SS|confirmed-promo|Pininfarina Battista|strong
+Cars|Supercars|1996|Pegassi|Infernus|N|T1,SS|confirmed-promo|Lamborghini Diablo|strong
+Cars|Supercars||Grotti|Itali RSX|N||confirmed-game|Ferrari SF90 Stradale|strong
+Cars|Supercars||Pegassi|Tempesta|N|T2,SS,WCC|confirmed-promo|Lamborghini Huracán (WCC built a police version)|strong
+Cars|Supercars||Truffade|Thrax|N|SS|confirmed-promo|Bugatti Divo|strong
+Cars|Supercars||Pegassi|Vitello|Y|T1,T2,SS|confirmed-promo|Lamborghini Aventador SV|strong
+Cars|Supercars||Granforma|Zorrusso|N|T1,SS|confirmed-promo|Pagani Huayra / Zonda (badge moved to Granforma in VI)|likely
+Cars|SUVs||Vapid|Aleutian|N|T2,SS|confirmed-promo|4th-gen Ford Expedition|strong
+Cars|SUVs||Karin|Allander|Y|SS,LK|confirmed-promo|5th-gen Toyota RAV4 (XA50)|strong
+Cars|SUVs||Pfister|Astron|N|T2,SS|confirmed-promo|Porsche Macan|strong
+Cars|SUVs||Gallivanter|Baller|N|LK|confirmed-game|Range Rover (2nd-gen Baller lineage)|likely
+Cars|SUVs||Gallivanter|Baller ST-D|N|SS|confirmed-promo|5th-gen Range Rover (L460)|strong
+Cars|SUVs||Albany|Cavalcade XL|N|SS|confirmed-promo|2021-24 Cadillac Escalade|strong
+Cars|SUVs|1982||Crawler|Y||confirmed-game||unidentified
+Cars|SUVs||Bravado|Dorado|N|SS|confirmed-promo|1st-gen Dodge Durango|strong
+Cars|SUVs||Benefactor|Dubsta|N|T1,SS|confirmed-promo|Mercedes-Benz G-Class (AMG G 65 grille in VI)|strong
+Cars|SUVs||Declasse|Granger|N|T2|confirmed-promo|Chevrolet Suburban / Tahoe|likely
+Cars|SUVs||Declasse|Granger 3600LX|N|T1|confirmed-promo|11th-gen Chevrolet Suburban|strong
+Cars|SUVs|||Gresley XT|Y||confirmed-game|Jeep Grand Cherokee (Bravado Gresley lineage)|likely
+Cars|SUVs|1995|Annis|Hellion|N|T1,SS|confirmed-promo|Nissan Patrol (Y60)|strong
+Cars|SUVs||Buckingham|Jubilee|N|T1,SS|confirmed-promo|Rolls-Royce Cullinan|strong
+Cars|SUVs||Canis|Kamacho|N|LK|confirmed-game|Jeep Crew Chief 715 / Nukizer concepts|strong
+Cars|SUVs||Dundreary|Landstalker XL|N|T1,T2,SS|confirmed-promo|4th-gen Lincoln Navigator|strong
+Cars|SUVs||Canis|Mesa|N||confirmed-game|Jeep Wrangler|likely
+Cars|SUVs|||Montagne|Y||confirmed-game||unidentified
+Cars|SUVs|||Montagne XL|Y||confirmed-game||unidentified
+Cars|SUVs|1970|Vapid|Riata|Y|LK|confirmed-game|1st-gen Ford Bronco (nameplate lineage)|likely
+Cars|SUVs||Übermacht|Rebla GTS|N|LK|confirmed-game|BMW X5 (G05)|strong
+Cars|SUVs||Pegassi|Toros|N|SS,LK|confirmed-promo|Lamborghini Urus|strong
+Cars|SUVs||Benefactor|XLS|N|LK|confirmed-game|Mercedes-Benz GLS 63 AMG (X166)|strong
+Cars|Vans||Brute|Boxville|N||confirmed-game|Grumman Olson step van|likely
+Cars|Vans|1998|Declasse|Burrito|N||confirmed-game|Chevrolet / GMC G-Series van|likely
+Cars|Vans|1978|Zirconium|Journey|N||confirmed-game|Late-1970s Class C motorhome|likely
+Cars|Vans|1983||Moocher|Y||confirmed-game||unidentified
+Cars|Vans||Bravado|Rumpo|N||confirmed-game|Ford Transit / Ram ProMaster-style van|likely
+Cars|Vans|||Shifter|Y||confirmed-game||unidentified
+Cars|Vans|||Shuttle|Y||confirmed-game|Mercedes-Benz Sprinter-style passenger van|likely
+Cars|Vans|||Sojourn|Y||confirmed-game||unidentified
+Cars|Vans||Vapid|Speedo|N|T1,SS|confirmed-promo|2006-10 Chevrolet Express / Ford E-Series|strong
+Cars|Vans|||Spritz|Y||confirmed-game||unidentified
+Cars|Vans|1995||Trotter|Y||confirmed-game||unidentified
+Cars|Vans||Karin|Vivanite|N||confirmed-game|4th-gen Toyota Sienna XSE|strong
+Cars|Vans|1974|Vapid|Youga|N|T1|confirmed-promo|1969-74 Ford Econoline|strong
+Cars|Vans|1979||Youga XL|Y||confirmed-game|Late-1970s Ford Econoline (nameplate lineage)|likely
+Bikes|Motorcycles & Bicycles|||Aerobike|Y||confirmed-game||unidentified
+Bikes|Motorcycles & Bicycles||Principe|Alvino V1|Y|SS|confirmed-promo|Ducati Panigale V2|strong
+Bikes|Motorcycles & Bicycles|||Aphid|Y||confirmed-game||unidentified
+Bikes|Motorcycles & Bicycles||LCC|Avarus|N|T2,SS|confirmed-promo|Orange County Choppers custom|strong
+Bikes|Motorcycles & Bicycles|||BMX|N||confirmed-game|Generic BMX bicycle|likely
+Bikes|Motorcycles & Bicycles||Maibatsu|Boomazoom|Y||confirmed-game||unidentified
+Bikes|Motorcycles & Bicycles||Nagasaki|Carbon RS|N|T1|confirmed-promo|Ducati 1199 / EBR 1190RS|strong
+Bikes|Motorcycles & Bicycles|1972|Western|Cliffhanger|N||confirmed-game|Harley-Davidson XR-750|strong
+Bikes|Motorcycles & Bicycles|||Crusher|Y||confirmed-game||unidentified
+Bikes|Motorcycles & Bicycles|||Cruiser|N||confirmed-game|Beach cruiser bicycle|likely
+Bikes|Motorcycles & Bicycles||Dinka|Double-T|N|T1|confirmed-promo|Honda CBR1000RR (SC59) / Ducati Desmosedici RR|strong
+Bikes|Motorcycles & Bicycles|1972|Dinka|Enduro|N|UE|confirmed-promo|1970s Honda XL-series trail bike (Ultimate Edition camo bike)|likely
+Bikes|Motorcycles & Bicycles|||Erode|Y||confirmed-game||unidentified
+Bikes|Motorcycles & Bicycles||Pegassi|Esskey|N||confirmed-game|Ducati Scrambler|likely
+Bikes|Motorcycles & Bicycles|||FAN-E|Y||confirmed-game||unidentified
+Bikes|Motorcycles & Bicycles||Pegassi|FCR 1000|N||confirmed-game|BMW R nineT café racer|likely
+Bikes|Motorcycles & Bicycles||Principe|Lectro|N|SS|confirmed-promo|Ducati Streetfighter S|strong
+Bikes|Motorcycles & Bicycles|||Lombike|Y||confirmed-game||unidentified
+Bikes|Motorcycles & Bicycles||Maibatsu|Manchez|N|SS|confirmed-promo|KTM EXC enduro|likely
+Bikes|Motorcycles & Bicycles||Western|Nightblade|N|LK|confirmed-game|Harley-Davidson V-Rod|likely
+Bikes|Motorcycles & Bicycles|||Nimbe|Y||confirmed-game||unidentified
+Bikes|Motorcycles & Bicycles|||Ragno|Y||confirmed-game||unidentified
+Bikes|Motorcycles & Bicycles||Maibatsu|Sanchez|N|T1,SS|confirmed-promo|Honda CRF / Yamaha YZ motocross bike|likely
+Bikes|Motorcycles & Bicycles|||Scorcher|N|T1,LK|confirmed-game|Mountain bike|likely
+Bikes|Motorcycles & Bicycles|||SFB 1000|Y||confirmed-game||unidentified
+Bikes|Motorcycles & Bicycles|||Sovereign 107|Y||confirmed-game|Harley-Davidson touring bike (Milwaukee-Eight 107 name)|likely
+Bikes|Motorcycles & Bicycles||Nagasaki|Street Blazer|N|T1,LK|confirmed-promo|Yamaha Banshee-style ATV|likely
+Bikes|Motorcycles & Bicycles||Dinka|Verus|N|T1,SS|confirmed-promo|Honda TRX ATV|strong
+Bikes|Motorcycles & Bicycles||Western|Zombie Bobber|N||confirmed-game|Custom bobber|likely
+Watercraft|Boats|||700 GT|Y||confirmed-game||unidentified
+Watercraft|Boats|||Airgator|Y||confirmed-game|Panther-style airboat|likely
+Watercraft|Boats|||Azure|Y||confirmed-game||unidentified
+Watercraft|Boats|||500|Y||confirmed-game||unidentified
+Watercraft|Boats|||Bombora|Y||confirmed-game||unidentified
+Watercraft|Boats|||Calder|Y||confirmed-game||unidentified
+Watercraft|Boats|||Clarion|Y|T1,SS|confirmed-promo||unidentified
+Watercraft|Boats|||Como|Y||confirmed-game|Riva-style runabout (name lineage)|likely
+Watercraft|Boats|||Cretacean|Y||confirmed-game||unidentified
+Watercraft|Boats|||Dibnah|Y||confirmed-game||unidentified
+Watercraft|Boats|||Flatdeck|Y||confirmed-game||unidentified
+Watercraft|Boats|||Fortune|Y||confirmed-game||unidentified
+Watercraft|Boats|||Hemming|Y||confirmed-game||unidentified
+Watercraft|Boats|||Hydroblast|Y||confirmed-game|Sea-Doo RXT-X 300-style jet ski|likely
+Watercraft|Boats||Crest|Kayak|Y|UE|confirmed-promo|Sit-on-top kayak|likely
+Watercraft|Boats|||L20S|Y||confirmed-game||unidentified
+Watercraft|Boats|||L35P|Y||confirmed-game||unidentified
+Watercraft|Boats||Dinka|Marquis|N|T1,T2,SS|confirmed-promo|Sailing yacht|likely
+Watercraft|Boats|||Nepa|Y||confirmed-game||unidentified
+Watercraft|Boats|||Pontoon|Y||confirmed-game|Pontoon boat|likely
+Watercraft|Boats|||Rhode|Y||confirmed-game||unidentified
+Watercraft|Boats|||Sea Enchantress|Y||confirmed-game||unidentified
+Watercraft|Boats|||Sedna|Y||confirmed-game||unidentified
+Watercraft|Boats|||Shasa|Y||confirmed-game||unidentified
+Watercraft|Boats||Shitzu|Squalo|N|UE|confirmed-promo|Offshore speedboat (Ultimate Edition livery)|likely
+Watercraft|Boats|||Tao|Y||confirmed-game||unidentified
+Watercraft|Boats|||Torlan|Y||confirmed-game||unidentified
+Watercraft|Boats|||Yakuruna|Y||confirmed-game||unidentified
+Aircraft|Planes & Helicopters||Bottcher|015A|Y||confirmed-game||unidentified
+Aircraft|Planes & Helicopters||Bottcher|020|Y||confirmed-game||unidentified
+Aircraft|Planes & Helicopters||Lapwing|300-H|Y||confirmed-game||unidentified
+Aircraft|Planes & Helicopters||Decker|Crake|Y||confirmed-game||unidentified
+Aircraft|Planes & Helicopters||Mammoth|Dodo|N||confirmed-game|Cessna 206 floatplane|likely
+Aircraft|Planes & Helicopters||Meteor|Duster|N|T1,SS|confirmed-promo|Boeing-Stearman biplane crop duster|likely
+Aircraft|Planes & Helicopters||Lapwing|Mallard|N|SS|confirmed-promo|Zivko Edge 540 / Extra EA-300|strong
+Aircraft|Planes & Helicopters||Lapwing|Mammatus|N|T2,SS|confirmed-promo|Cessna 172 / 177 / 182|strong
+Aircraft|Planes & Helicopters||Pussycat|Mammatus|N|T2,SS|confirmed-promo|Cessna 172 (Pussycat livery)|strong
+Aircraft|Planes & Helicopters||Buckingham|Maverick|N||confirmed-game|Bell 206 JetRanger|likely
+Aircraft|Planes & Helicopters||Lapwing|Nimbus|N|T1,SS|confirmed-promo|Cessna Citation Longitude|strong
+Aircraft|Planes & Helicopters||Nagasaki|Sea Sparrow|N||confirmed-game|Robinson R44 floats|likely
+Aircraft|Planes & Helicopters||Buckingham|Shamal|N|T1,SS|confirmed-promo|Learjet business jet|likely
+Aircraft|Planes & Helicopters||Lapwing|Streamer 216-C|Y||confirmed-game||unidentified
+Aircraft|Planes & Helicopters||Buckingham|SuperVolito|N|T1|confirmed-promo|Eurocopter EC145|strong
+Aircraft|Planes & Helicopters||Buckingham|Swift|N|SS|confirmed-promo|AgustaWestland AW109 Grand|strong
+Aircraft|Planes & Helicopters||Buckingham|Volatus|N|SS|confirmed-promo|Airbus H160 / Eurocopter EC155|strong
+Service|Trucks|1997|Interstate|Benson|N||confirmed-game|International box truck|likely
+Service|Trucks||Cartright|Biff|N|LK|confirmed-game|Kenworth T300|strong
+Service|Trucks||Declasse|D7700|Y||confirmed-game|Chevrolet Kodiak / C7500 medium-duty truck (name lineage)|likely
+Service|Trucks||Vapid|Guardian TX2|Y||confirmed-game||unidentified
+Service|Trucks||Cartright|Hauler|N||confirmed-game|Kenworth K100 / Peterbilt cab-over|strong
+Service|Trucks||Maibatsu|Iota|Y||confirmed-game|Isuzu Elf / N-Series (per GTA Wiki trailer ID)|likely
+Service|Trucks||JoBuilt|MB2-10|Y||confirmed-game||unidentified
+Service|Trucks||Maibatsu|Mule|N|T1,SS|confirmed-promo|Mitsubishi Fuso Canter-style box truck|likely
+Service|Trucks||MTL|Packer|N|T1,T2,SS|confirmed-promo|Kenworth / Peterbilt car hauler tractor|likely
+Service|Trucks||1776|Phantom|N|SS|confirmed-promo|Peterbilt 379-style long-nose tractor|likely
+Service|Trucks|1981|JoBuilt|Phantom Custom|N|T1,SS|confirmed-promo|Customized Peterbilt 359-style tractor|likely
+Service|Trucks||JoBuilt|Rubble|N|T1|confirmed-promo|Mack Granite dump truck|likely
+Service|Utility||HVY|Airtug|N||confirmed-game|Airport baggage tug|likely
+Service|Utility||Maibatsu|Caddy|N|T1,LK|confirmed-promo|Golf cart|likely
+Service|Utility|1982|Maibatsu|Caddy|N|T1,LK|confirmed-promo|1980s golf cart|likely
+Service|Utility|1932|Vapid|Golfer|Y||confirmed-game|Golf cart styled as a 1932 Ford|likely
+Service|Utility|||Lifta|N||confirmed-game|Forklift|likely
+Service|Utility||Brute|Ripley|N||confirmed-game|SCHOPF pushback tractor|strong
+Service|Utility||Brute|Taco Van|N||confirmed-game|Food truck on a step-van chassis|likely
+Service|Utility|||TH42 Telehandler|Y||confirmed-game|JCB / Caterpillar telehandler|likely
+Service|Utility|1980|Interstate|Yankee|N||confirmed-game|International / GMC tow truck|likely
+Service|Emergency||Declasse|Ambulance|N||confirmed-game|Chevrolet-based Type III ambulance|likely
+Service|Emergency||Interstate|Ambulance|N||confirmed-game|International-based Type I ambulance|likely
+Service|Emergency||Hauners|Brigade|Y||confirmed-game|Fire department truck|likely
+Service|Emergency||Dingus|Garda|Y||confirmed-game||unidentified
+Service|Emergency||Brute|Police Riot|N|T2,SS|confirmed-promo|International 4700 armored truck|strong
+Service|Emergency||MTL|Pumper|Y||confirmed-game|Fire engine pumper|likely
+Service|Emergency|1999|Interstate|Stockade|N|T1|confirmed-promo|International 4700 armored cash truck|strong
+Service|Military||Hauners|APC|N|SS|confirmed-promo|BRDM-2 / wheeled APC|likely
+Service|Military||Bottcher|Buzzard|N|LK|confirmed-game|MD 500 Defender / Little Bird|likely
+Service|Military||Hauners|Cargobob|N||confirmed-game|Boeing CH-46 / CH-47 tandem rotor|likely
+Service|Military||Hauners|P-996 LAZER|N|SS|confirmed-promo|F-16C Fighting Falcon|strong
+Service|Military|1992|Mammoth|Patriot|N||confirmed-game|Hummer H1|strong
+Service|Military||Hauners|Rhino Tank|N||confirmed-game|M1 Abrams|likely
+Service|Military||Hauners|Ridgway|Y||confirmed-game||unidentified
+Service|Military||Buckingham|Valkyrie|N|SS|confirmed-promo|Bell UH-1Y Venom|strong
+Service|Industrial||Brute|B3000 Excavator|Y||confirmed-game|Tracked excavator|likely
+Service|Industrial||HVY|Bulldozer|N||confirmed-game|Caterpillar D-series dozer|likely
+Service|Industrial||MTL|CR5013|Y||confirmed-game|Mobile crane|likely
+Service|Industrial||HVY|Dump|N||confirmed-game|Caterpillar 797-class haul truck|strong
+Service|Industrial|1999|Jack Sheepe|Fieldmaster|N|SS|confirmed-promo|John Deere tractor|likely
+Service|Industrial||Stanley|Furrow TC 2350|Y||confirmed-game|Farm tractor|likely
+Service|Transport||Whiffler|Airport Bus|N||confirmed-game|Rental-car shuttle bus|likely
+Service|Transport||Whiffler|Bus|N||confirmed-game|New Flyer Xcelsior transit bus|likely
+Service|Transport||Whiffler|Dashound|N||confirmed-game|MCI Renaissance E-series coach|strong
+Service|Transport||Brute|Rental Bus|Y||confirmed-game|Cutaway shuttle bus|likely
+Service|Transport||Hulls|Seacab|Y||confirmed-game|Water taxi|likely
+Service|Transport||Vapid|Taxi|N|SS|confirmed-promo|Ford Crown Victoria / Taurus taxi|likely
+Other|Trains|||AML 205|Y||confirmed-game|GE Genesis-style passenger locomotive|likely
+Other|Trains|||AML C2|Y||confirmed-game|Amtrak Viewliner-style car|likely
+Other|Trains|||Freight Train|N|SS|confirmed-promo|EMD GP38-2|strong
+Other|Trains|||Freight Car|N||confirmed-game|Freight rolling stock|likely
+Other|Trains|||Metrotrain|N||confirmed-game|Siemens P2000 / Hitachi Rail metro|likely
+Other|Trains|||TR5000|Y||confirmed-game||unidentified
+Other|Miscellaneous|||Inflatable Flamingo|Y||confirmed-game|Pool float|likely
+Other|Miscellaneous|||Inflatable Tow Ring|Y||confirmed-game|Towable tube|likely
+Other|Miscellaneous||Obey|Wheelchair|Y||confirmed-game|Power wheelchair|likely
+Leaked|Leak only|||Alpha|N|LK|speculative|Mercedes-Benz C-Class coupe (GTA V Albany Alpha lineage)|likely
+Leaked|Leak only|||Locust|N|LK|speculative|Lotus Exige|likely
+Leaked|Leak only|||Schafter LWB|N|LK|speculative|Mercedes-Benz S-Class long-wheelbase|likely
+Leaked|Leak only|||Sabre Turbo|N|LK|speculative|Chevrolet Chevelle / Buick GSX|likely
+Leaked|Leak only|||Ingot|N|LK|speculative|Volvo 240 wagon|likely
+Leaked|Leak only|||Regina|N|LK|speculative|Chevrolet Caprice wagon|likely
+Leaked|Leak only|||Novak|N|LK|speculative|Lexus UX / Toyota C-HR|likely
+Leaked|Leak only|||Sadler|N|LK|speculative|Chevrolet / GMC 1500 pickup|likely
+Leaked|Leak only|||Camper|N|LK|speculative|Dodge / Ford camper van|likely
+Leaked|Leak only|||Minivan|N|LK|speculative|Dodge Caravan / Chrysler Town & Country|likely
+Leaked|Leak only|||Moonbeam|N|LK|speculative|Chevrolet Astro / GMC Safari|likely
+Leaked|Leak only|||Rumpo Custom|N|LK|speculative|Lifted Ford Transit|likely
+Leaked|Leak only|||Utility Truck|N|LK|speculative|Toyota Tundra service body (Contender-based)|likely
+Leaked|Leak only|||Mixer|N|LK|speculative|4-axle concrete mixer|likely
+Leaked|Leak only|||Reefer|N|LK|speculative|Fishing trawler|likely
+Leaked|Leak only|||Sheriff SUV|N|LK|speculative|Police-spec full-size SUV|likely
+Leaked|Leak only|||DF8-90|N|LK|speculative|1980s Mercedes-Benz 190E (GTA IV Fathom lineage)|likely
+Leaked|Leak only||Willard|Station wagon|Y|LK|speculative|Buick Roadmaster Estate-style wagon|likely
+Leaked|Leak only|||6x6 conversion van|Y|LK|speculative|6x6 van conversion|unidentified
+Leaked|Leak only|||SERA minivan|Y|LK|speculative||unidentified
+Leaked|Leak only|||VCIA train|Y|LK|speculative|Airport people mover|likely
